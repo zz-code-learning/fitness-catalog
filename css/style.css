@@ -1,0 +1,218 @@
+/* 使用 :root 定义全局CSS变量，便于统一管理和修改网站的主题颜色与字体。*/
+:root {
+    --primary-color: #00aaff;
+    --background-color: #121212;
+    --surface-color: #1e1e1e;
+    --text-color: #f5f5f5;
+    --text-secondary-color: #aaaaaa;
+}
+
+/* 全局盒模型与边距重置 */
+/* 
+  - 使用 box-sizing: border-box; 让元素的宽度和高度计算包含内边距和边框
+  - 清除所有元素的默认 margin 和 padding，确保样式从零开始
+*/
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 基础页面样式 */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* 主要布局容器样式 */
+/* 为主要内容区域设置最大宽度并水平居中，提升大屏幕下的可读性。*/
+header,
+main,
+footer {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+header {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    border-top: 1px solid var(--surface-color);
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary-color);
+}
+
+header h1 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    font-size: 2.5rem;
+}
+
+header p {
+    color: var(--text-secondary-color);
+    font-size: 1.1rem;
+}
+
+/* 产品列表网格容器 */
+/* 使用 Flexbox 创建灵活的网格布局。flex-wrap: wrap; 允许项目自动换行。*/
+.grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* 单个产品卡片样式 */
+.product-card {
+    background-color: var(--surface-color);
+    border-radius: 12px; 
+    overflow: hidden; /* 确保图片不会溢出圆角 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    cursor: pointer;
+    /* transition 属性为悬停效果添加平滑的动画过渡 */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column; /* 让卡片内部内容垂直排列 */
+}
+
+.product-card:hover {
+    transform: translateY(-8px); /* 鼠标悬停时，卡片向上移动，产生浮动感 */
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px; 
+    /* object-fit: cover; 保证图片在固定尺寸容器内不变形，自动裁剪多余部分以填充 */
+    object-fit: cover;
+    display: block; /* 消除图片下方的微小默认间隙 */
+}
+
+.product-card .card-content {
+    padding: 1.5rem;
+    flex-grow: 1; /* 内容区占据剩余所有空间 */
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+    color: var(--text-color);
+    flex-grow: 1; /* 标题占据内容区的剩余空间，把价格推到底部 */
+}
+
+.product-card .price {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+#product-detail-container .detail-content {
+    background-color: var(--surface-color);
+    padding: 2rem;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 2rem;
+}
+
+#product-detail-container img {
+    max-width: 400px;
+    width: 45%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+#product-detail-container .info {
+    width: 55%;
+}
+
+#product-detail-container h2 {
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+#product-detail-container .price {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+#product-detail-container .description {
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+#product-detail-container .specs ul {
+    list-style: none; /* 去掉列表项的小圆点 */
+}
+
+#product-detail-container .specs li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #333;
+}
+
+#back-to-list-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    transition: background-color 0.3s ease;
+}
+
+#back-to-list-btn:hover {
+    background-color: #0088cc;
+}
+
+/* 通用工具类 */
+.hidden {
+    /* !important 确保这个隐藏规则拥有最高优先级，覆盖其他可能的 display 样式 */
+    display: none !important;
+}
+
+
+/* 当屏幕宽度小于等于 768px 时 (典型的平板和手机屏幕)，应用以下样式 */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .product-card {
+        width: 90%; /* 在小屏幕上，让卡片宽度占满大部分空间，形成单列布局 */
+        max-width: 400px; /* 但最大不超过400px，防止在稍大屏幕上过宽 */
+    }
+
+    #product-detail-container .detail-content {
+        flex-direction: column; /* 详情页的图片和文字改为垂直排列 */
+        padding: 1.5rem;
+    }
+
+    #product-detail-container img,
+    #product-detail-container .info {
+        width: 100%; /* 图片和信息区的宽度都设为100% */
+        max-width: none;
+    }
+
+    #product-detail-container h2 {
+        font-size: 1.8rem;
+    }
+}

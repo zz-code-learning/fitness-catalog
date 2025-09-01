@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "奥林匹克标准杠铃",
+    "price": 1299.99,
+    "image": "images/barbell.webp",
+    "description": "2.2米标准杠，专为力量举和复合训练设计，承重高达700磅。",
+    "details": {
+      "material": "高强度弹簧钢",
+      "weight": "20kg (44lbs)",
+      "target_muscles": "全身主要肌群"
+    }
+  },
+  {
+    "id": 2,
+    "name": "坐姿推胸机",
+    "price": 8500.00,
+    "image": "images/chest-press-machine.webp",
+    "description": "商用级设计，提供稳定且安全的推胸动作轨迹，精准刺激胸大肌。",
+    "details": {
+      "material": "加厚商用钢材",
+      "feature": "可调节座椅，人体工学握把",
+      "target_muscles": "胸部、肩部、三头肌"
+    }
+  },
+  {
+    "id": 3,
+    "name": "双杠臂屈伸架",
+    "price": 759.50,
+    "image": "images/dip-station.webp",
+    "description": "稳固的H型底座，自重训练的王牌器械，有效锻炼上肢力量。",
+    "details": {
+      "material": "工业级钢材",
+      "feature": "防滑握把，加宽底座",
+      "target_muscles": "三头肌、胸部下沿、肩部"
+    }
+  },
+  {
+    "id": 4,
+    "name": "六角包胶哑铃组",
+    "price": 899.00,
+    "image": "images/dumbbells.webp",
+    "description": "橡胶包裹防止磨损地板，六角设计稳定不滚动，适合家庭健身房。",
+    "details": {
+      "material": "铸铁，环保橡胶",
+      "weight": "5kg, 10kg, 15kg (对)",
+      "target_muscles": "全身各部位肌群"
+    }
+  },
+  {
+    "id": 5,
+    "name": "竞技壶铃",
+    "price": 350.50,
+    "image": "images/kettlebell.webp",
+    "description": "一体铸造成型，重心稳定，适合爆发力训练和高强度间歇有氧。",
+    "details": {
+      "material": "整体铸铁",
+      "weight": "20kg (44lbs)",
+      "target_muscles": "核心、臀腿、肩背"
+    }
+  },
+  {
+    "id": 6,
+    "name": "高位下拉训练器",
+    "price": 9800.00,
+    "image": "images/lat-pulldown-machine.webp",
+    "description": "精准锻炼背阔肌，打造宽阔背影的关键器械，配重块调节方便。",
+    "details": {
+      "material": "钢材，高强度钢索",
+      "feature": "150kg配重块，可调节腿部固定泡棉",
+      "target_muscles": "背阔肌、菱形肌、二头肌"
+    }
+  },
+  {
+    "id": 7,
+    "name": "腿部推蹬机",
+    "price": 15500.00,
+    "image": "images/leg-press-machine.webp",
+    "description": "45度角设计，安全承载大重量，全面刺激腿部肌群，减少脊柱压力。",
+    "details": {
+      "material": "商用重型钢材",
+      "feature": "超大防滑脚踏板，线性轴承轨道",
+      "target_muscles": "股四头肌、臀大肌、腘绳肌"
+    }
+  },
+  {
+    "id": 8,
+    "name": "壁挂式引体向上杆",
+    "price": 249.00,
+    "image": "images/pull-up-bar.webp",
+    "description": "节省空间的家庭健身优选，多种握距选择，全面刺激上肢。",
+    "details": {
+      "material": "高强度钢管",
+      "feature": "多功能握把，最大承重200kg",
+      "target_muscles": "背部、二头肌、核心"
+    }
+  },
+  {
+    "id": 9,
+    "name": "多功能弹力带",
+    "price": 79.90,
+    "image": "images/resistance-band.webp",
+    "description": "天然乳胶材质，高弹性，适用于热身、康复及辅助训练。",
+    "details": {
+      "material": "天然乳胶",
+      "feature": "提供多种阻力级别",
+      "target_muscles": "全身辅助训练"
+    }
+  },
+  {
+    "id": 10,
+    "name": "深蹲力量架",
+    "price": 4599.00,
+    "image": "images/squat-rack.webp",
+    "description": "自由力量训练的核心，提供安全的深蹲、卧推环境，配备J钩和保护杆。",
+    "details": {
+      "material": "75x75mm加厚钢管",
+      "feature": "可调节J钩与安全保护臂",
+      "target_muscles": "腿部、臀部、胸部、全身"
+    }
+  }
+]

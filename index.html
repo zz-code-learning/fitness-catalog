@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <!-- 元信息：定义字符集和视口，确保跨设备显示正常 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width initial-scale=1.0">
+
+    <title>健身器材目录</title>
+    
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>顶级健身器材</h1>
+        <p>打造你的专属私人健身房</p>
+    </header>
+    <main>
+        <!-- 
+            产品列表容器
+            - 初始状态为空。
+            - JavaScript将通过ID 'product-list-container'找到此元素，
+              并动态地将所有产品卡片填充到这里。
+        -->
+        <section id="product-list-container" class="grid-container">
+
+        </section>
+
+        <!-- 产品卡片将由JS动态生成 -->
+        <section id="product-detail-container" class="hidden">
+
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 健身器材目录. 版权所有.</p>
+    </footer>
+
+    <!-- 
+        链接到外部JavaScript文件
+        - 'defer' 属性确保脚本在HTML文档完全解析完毕后执行，避免脚本操作不存在的DOM元素。
+    -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>
